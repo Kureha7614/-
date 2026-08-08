@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="夏休み課題/夏休み課題.vcxproj" />
+  <Project Path="夏休み課題/夏休み課題.vcxproj" Id="e05b6382-f90c-4568-b02b-c087a6745dfe" />
 </Solution>
