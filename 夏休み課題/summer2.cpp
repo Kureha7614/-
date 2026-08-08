@@ -80,6 +80,7 @@ bool PlayerTurn(bool map[])
 		if (cin.fail())
 		{
 			cin.clear();
+			// 入力バッファをクリアする
 			cin.ignore(10000, '\n');
 			cout << "0～2の数字を入力してください。" << endl;
 			continue;
