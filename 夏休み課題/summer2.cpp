@@ -153,7 +153,8 @@ bool CpuTurn(bool map[])
 void Game()
 {
 	bool map[MAX_MASU] = {};
-	srand(static_cast<unsigned int>(time(nullptr)));
+	// 乱数の初期化
+	srand(unsigned(time(NULL)));
 
 	cout << "ゲームスタート！" << endl;
 	ShowMap(map);
