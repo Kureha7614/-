@@ -161,26 +161,27 @@ void Game()
 
 	while (true)
 	{
+		// プレイヤーのターンにならなかったら
 		if (!PlayerTurn(map))
 		{
 			cout << "CPUの勝ちです！" << endl;
 			break;
 		}
 		ShowMap(map);
-
+		//マップがすべて埋まっていたら
 		if (IsFull(map))
 		{
 			cout << "プレイヤーの勝ちです！" << endl;
 			break;
 		}
-
+		// CPUのターンにならなかったら
 		if (!CpuTurn(map))
 		{
 			cout << "プレイヤーの勝ちです！" << endl;
 			break;
 		}
 		ShowMap(map);
-
+		//マップがすべて埋まっていたら
 		if (IsFull(map))
 		{
 			cout << "CPUの勝ちです！" << endl;
